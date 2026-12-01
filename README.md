@@ -1,4 +1,4 @@
-# QuickCart — Multi-page Full-Stack eCommerce Demo
+# QuickCart — Full-Stack eCommerce Project
 
 A lightweight student eCommerce application with a multi-page React storefront and a Java Spring Boot REST API.
 
